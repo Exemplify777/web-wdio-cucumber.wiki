@@ -1,4 +1,4 @@
-# Quality Attributes Template
+[# Quality Attributes Template
 
 ## Quality Attribute: [Attribute Name]
 
@@ -29,3 +29,4 @@
 ### Summary:
 [A brief summary of the key points discussed in relation to this quality attribute.]
 
+](https://docs.google.com/document/d/1FMPhm97bxguPGNnJyGzcyPipIzEYXe90jyH93tEYJmQ/edit?usp=sharing)
