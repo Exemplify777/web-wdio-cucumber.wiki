@@ -1,32 +1,35 @@
-[# Quality Attributes Template
+# Business Feature: [Feature Name]
 
-## Quality Attribute: [Attribute Name]
+## User Story
 
-### Description:
-[A brief description of the quality attribute and its significance in the context of the software system.]
+**As a** [User Role],
+**I want** [Desired Action]
+**So that** [Intended Outcome].
 
-### Importance:
-[High, Medium, Low] - Indicate the level of importance of this attribute to the success of the system.
+## Description
 
-### Considerations:
-[List any specific considerations, factors, or aspects that need to be taken into account when designing for this quality attribute.]
+[A brief description of the business feature, its context, and its significance.]
 
-### Associated Metrics:
-[List relevant metrics that can be used to measure or evaluate the level of achievement for this quality attribute.]
+## Acceptance Criteria
 
-### Trade-offs:
-[Describe any potential trade-offs or conflicts with other quality attributes that might arise when focusing on this attribute.]
+1. [Acceptance Criterion 1]
+   - [Details about the first acceptance criterion.]
 
-### Mitigation Strategies:
-[Outline strategies and techniques that can be employed to address potential challenges or risks related to this quality attribute.]
+2. [Acceptance Criterion 2]
+   - [Details about the second acceptance criterion.]
 
-### Examples:
-[Provide real-world examples or scenarios where this quality attribute is of utmost importance.]
+3. [Acceptance Criterion 3]
+   - [Details about the third acceptance criterion.]
 
-### Related Quality Attributes:
-[List any related quality attributes that might be influenced by or have an impact on this attribute.]
+## Dependencies
 
-### Summary:
-[A brief summary of the key points discussed in relation to this quality attribute.]
+[List any dependencies, prerequisites, or related features that this business feature relies on.]
 
-](https://docs.google.com/document/d/1FMPhm97bxguPGNnJyGzcyPipIzEYXe90jyH93tEYJmQ/edit?usp=sharing)
+## Related User Stories
+
+[List any related user stories that are part of the same feature or share a similar context.]
+
+## Notes
+
+[Any additional notes, considerations, or clarifications related to the feature.]
+
